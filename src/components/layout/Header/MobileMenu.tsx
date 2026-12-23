@@ -7,7 +7,7 @@ export default function MobileMenu({ children }: { children: ReactNode }) {
   const Icon = open ? X : Menu
 
   return (
-    <div ref={container} className="relative lg:hidden">
+    <div ref={container} className="relative min-[64.0625rem]:hidden">
       <button
         ref={trigger}
         type="button"

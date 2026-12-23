@@ -8,7 +8,7 @@ export default function LocationSelector() {
   const { open, container, trigger, close, toggle } = useDisclosure()
 
   return (
-    <div ref={container} className="relative shrink-0">
+    <div ref={container} className="relative shrink-0 max-md:min-w-0 max-md:flex-1 md:max-[64.0625rem]:mr-auto">
       <button
         type="button"
         ref={trigger}
@@ -17,11 +17,11 @@ export default function LocationSelector() {
         onClick={toggle}
         className="flex h-11 w-full cursor-pointer items-center gap-2 rounded-lg px-2
           text-sm font-medium text-chocolate transition-colors hover:bg-vanilla
-          active:bg-warm-gray aria-expanded:bg-vanilla sm:px-3 sm:text-[0.9375rem]"
+          active:bg-warm-gray aria-expanded:bg-vanilla max-md:gap-1 max-md:px-1 sm:px-3 sm:text-[0.9375rem]"
       >
-        <MapPin size={20} aria-hidden="true" />
-        {selected}
-        <ChevronDown size={16} aria-hidden="true" className="ml-auto" />
+        <MapPin size={20} aria-hidden="true" className="shrink-0" />
+        <span className="truncate">{selected}</span>
+        <ChevronDown size={16} aria-hidden="true" className="ml-auto shrink-0" />
       </button>
       <ul
         id="locations"

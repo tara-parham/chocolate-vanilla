@@ -11,7 +11,7 @@ export default function SearchBar() {
       onSubmit={event => event.preventDefault()}
       className="flex h-11 min-w-0 items-center gap-2.5 rounded-lg border border-warm-gray
         bg-white pl-3.5 text-chocolate transition-colors focus-within:border-chocolate
-        focus-within:ring-2 focus-within:ring-chocolate/15"
+        focus-within:ring-2 focus-within:ring-chocolate/15 max-[64.0625rem]:order-last max-[64.0625rem]:w-full"
     >
       <Search size={20} aria-hidden="true" className="shrink-0" />
       <input
@@ -22,7 +22,7 @@ export default function SearchBar() {
         value={query}
         onChange={event => setQuery(event.target.value)}
         className="h-full min-w-0 flex-1 pr-2 text-base text-espresso outline-none
-          placeholder:text-espresso/65 lg:text-[0.9375rem] [&::-webkit-search-cancel-button]:hidden"
+          placeholder:text-espresso/65 min-[64.0625rem]:text-[0.9375rem] [&::-webkit-search-cancel-button]:hidden"
       />
       {query && (
         <button
